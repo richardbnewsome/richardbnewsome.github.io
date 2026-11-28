@@ -16,5 +16,3 @@ redirect_from:
   height="1000"
   style="border: 0;">
 </iframe>
-
-<p><a href="{{ base_path }}/files/Resume_RNewsome.pdf">Open or download the PDF</a></p>
