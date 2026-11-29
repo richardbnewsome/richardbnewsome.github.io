@@ -5,7 +5,7 @@ category: working
 permalink: /publication/2026-locked-out
 excerpt: 'Independent research project.'
 date: 2026-11-01
-paperurl: 'https://academicpages.github.io/files/paper2.pdf'
+paperurl: 'https://richardbnewsome.github.io/files/Locked_Out_Newsome.pdf'
 citation: 'Newsome, Richard. (2026). &quot;Locked Out: The Uneven Toll of Border Closures in Sub-Saharan Africa.'
 ---
 
